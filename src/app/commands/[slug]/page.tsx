@@ -5,7 +5,23 @@ import DocShell from "@/components/doc-shell";
 import commands from "@/lib/commands.json";
 type Command = typeof commands[number];
 export function generateStaticParams(){ return commands.map(c=>({slug:c.slug})); }
-export async function generateMetadata({params}:{params:Promise<{slug:string}>}):Promise<Metadata>{const {slug}=await params;const c=commands.find(x=>x.slug===slug);return {title:c?`/${c.name} command`:"Command",description:c?.description??"MultiZeno command reference"};}
+
+export async function generateMetadata({
+  params
+}: {
+  params: Promise<{ slug: string }>
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const c = commands.find(x => x.slug === slug);
+
+  return {
+    title: c ? `/${c.name} command` : "Command",
+    description: c?.description ?? "MultiZeno command reference",
+    alternates: {
+      canonical: `/commands/${encodeURIComponent(slug)}`
+    }
+  };
+}
 export default async function Page({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const c=commands.find(x=>x.slug===slug) as Command|undefined;if(!c)notFound();return <DocShell title={`/${c.name}`} eyebrow={`${c.category.toUpperCase()} COMMAND`} description={c.description}>
 <div className="mb-6 rounded-xl border border-white/10 bg-white/[0.025] p-5"><p className="text-xs font-semibold uppercase tracking-wider text-slate-500">Default access / permission metadata</p><p className="mt-2 text-sm text-slate-200">{c.permission}</p><p className="mt-3 text-xs leading-6 text-slate-500">This is the command's default registration permission or owner classification found in the source. The command may perform additional runtime checks. Discord server administrators can also restrict commands through Server Settings → Integrations.</p></div>
 <h2>Usage</h2><p>Open the Discord slash-command picker, select <code>/{c.name}</code>, then complete the options shown by Discord. The exact option list is shown below when it was available in the source definition.</p>

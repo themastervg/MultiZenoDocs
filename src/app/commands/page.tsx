@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import DocShell from "@/components/doc-shell";
 import commands from "@/lib/commands.json";
-export const metadata: Metadata = { title: "All Commands", description: "Complete source-derived MultiZeno Discord bot slash command reference." };
+export const metadata: Metadata = { title: "All Commands", description: "Complete source-derived MultiZeno Discord bot slash command reference.", alternates: { canonical: "/commands" } };
 const groups = ["Community", "Moderation", "Owner"];
 export default function Page() { return <DocShell title="Command reference" description={`Browse ${commands.length} command files discovered in the supplied MultiZeno source archive. Each reference includes the registered name, source description, permission information and options where they could be extracted.`}>
 <div className="mb-7 rounded-xl border border-indigo-300/20 bg-indigo-400/[0.06] p-4 text-sm text-indigo-100">This reference is generated from the supplied bot source archive. A command's actual access can also depend on checks inside its execute handler, Discord role hierarchy and channel overwrites.</div>

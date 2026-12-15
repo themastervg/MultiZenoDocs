@@ -1,7 +1,24 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, BookOpen, Bot, Command, LifeBuoy, ShieldCheck, SlidersHorizontal, Sparkles, Terminal, Users } from "lucide-react";
 import { site } from "@/lib/site";
 import SearchButton from "@/components/search-button";
+
+export const metadata: Metadata = {
+  title: "MultiZeno Discord Bot Documentation",
+  description:
+    "Explore the official MultiZeno Discord bot documentation. Learn how to invite the bot, configure permissions, use commands and manage available features.",
+  alternates: {
+    canonical: "/"
+  },
+  openGraph: {
+    type: "website",
+    url: "https://docs.mrvggames.com/",
+    title: "MultiZeno Discord Bot Documentation",
+    description:
+      "Official MultiZeno documentation, command references, setup guides and support."
+  }
+};
 
 const cards = [
   { icon: BookOpen, title: "Getting started", text: "Learn what MultiZeno is and how to add it to your Discord server.", href: "/docs/getting-started", label: "START HERE" },
