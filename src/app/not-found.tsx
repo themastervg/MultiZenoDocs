@@ -1,0 +1,3 @@
+import Link from "next/link";
+import { ArrowLeft } from "lucide-react";
+export default function NotFound() { return <div className="mx-auto flex min-h-[58vh] max-w-xl flex-col items-center justify-center px-5 text-center"><p className="text-xs font-bold tracking-[.2em] text-indigo-300">404 - PAGE NOT FOUND</p><h1 className="mt-5 text-5xl font-bold text-white">Lost in the docs?</h1><p className="mt-4 text-sm leading-7 text-slate-400">The page may have moved or the link may be incorrect.</p><Link href="/" className="mt-8 inline-flex items-center gap-2 rounded-xl bg-indigo-500 px-5 py-3 text-sm font-semibold text-white hover:bg-indigo-400"><ArrowLeft size={15}/> Back to home</Link></div>; }

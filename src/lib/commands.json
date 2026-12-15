@@ -1,0 +1,1181 @@
+[
+  {
+    "slug": "8ball",
+    "name": "8ball",
+    "category": "Community",
+    "description": "Ask the Magic 8-Ball a question",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [
+      {
+        "name": "question",
+        "type": "string",
+        "description": "Your yes/no question",
+        "required": true
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Community/8ball.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "avatar",
+    "name": "avatar",
+    "category": "Community",
+    "description": "Get a user",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [
+      {
+        "name": "user",
+        "type": "user",
+        "description": "Select a user",
+        "required": false
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Community/avatar.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "calculator",
+    "name": "calculator",
+    "category": "Community",
+    "description": "See the command implementation for its behavior.",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [],
+    "subcommands": [],
+    "source": "commands/Community/calculator.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "coinflip",
+    "name": "coinflip",
+    "category": "Community",
+    "description": "Flip a coin and get heads or tails",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [
+      {
+        "name": "times",
+        "type": "integer",
+        "description": "Number of times to flip the coin (1\u201325)",
+        "required": false
+      },
+      {
+        "name": "silent",
+        "type": "boolean",
+        "description": "Show the result only to you",
+        "required": false
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Community/coinflip.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "fast-typing-test",
+    "name": "fast-typing-test",
+    "category": "Community",
+    "description": "Starts a fast-type challenge",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [],
+    "subcommands": [],
+    "source": "commands/Community/typingtest.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "help",
+    "name": "help",
+    "category": "Community",
+    "description": "List all available commands with categories",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [],
+    "subcommands": [],
+    "source": "commands/Community/help.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "invites",
+    "name": "invites",
+    "category": "Community",
+    "description": "Invite management system",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [],
+    "subcommands": [
+      {
+        "name": "check",
+        "description": "Check user invites"
+      },
+      {
+        "name": "leaderboard",
+        "description": "Show top inviters"
+      },
+      {
+        "name": "create",
+        "description": "Create an invite link"
+      }
+    ],
+    "source": "commands/Community/invites.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "membercount",
+    "name": "membercount",
+    "category": "Community",
+    "description": "Show server member statistics",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [],
+    "subcommands": [],
+    "source": "commands/Community/membercount.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "permissions",
+    "name": "permissions",
+    "category": "Community",
+    "description": "Check a user",
+    "permission": "ManageRoles",
+    "options": [
+      {
+        "name": "user",
+        "type": "user",
+        "description": "User to check permissions for",
+        "required": true
+      },
+      {
+        "name": "private",
+        "type": "boolean",
+        "description": "Reply privately (ephemeral)",
+        "required": false
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Community/permissions.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "randomfact",
+    "name": "randomfact",
+    "category": "Community",
+    "description": "Get a random interesting fact in English and Hindi",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [],
+    "subcommands": [],
+    "source": "commands/Community/randomfact.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "rick-roll",
+    "name": "rick-roll",
+    "category": "Community",
+    "description": "Rick-Roll a member",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [],
+    "subcommands": [],
+    "source": "commands/Community/rick-roll.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "rock-paper",
+    "name": "rock-paper",
+    "category": "Community",
+    "description": "Play rock-paper-scissors with a friend",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [
+      {
+        "name": "opponent",
+        "type": "user",
+        "description": "The user you want to challenge",
+        "required": true
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Community/rock-paper.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "roleinfo",
+    "name": "roleinfo",
+    "category": "Community",
+    "description": "Get information about a role",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [
+      {
+        "name": "role",
+        "type": "role",
+        "description": "The role to get information about",
+        "required": true
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Community/roleinfo.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "roll",
+    "name": "roll",
+    "category": "Community",
+    "description": "Roll dice (e.g., 2d6 for two 6-sided dice)",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [
+      {
+        "name": "dice",
+        "type": "string",
+        "description": "Dice format (e.g., 2d6)",
+        "required": true
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Community/roll.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "serverinfo",
+    "name": "serverinfo",
+    "category": "Community",
+    "description": "Displays information about the server",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [],
+    "subcommands": [],
+    "source": "commands/Community/serverinfo.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "stats",
+    "name": "stats",
+    "category": "Community",
+    "description": "See the command implementation for its behavior.",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [],
+    "subcommands": [],
+    "source": "commands/Community/stats.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "tic-tac-toe",
+    "name": "tic-tac-toe",
+    "category": "Community",
+    "description": "Play a game of Tic Tac Toe on Discord",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [
+      {
+        "name": "user",
+        "type": "user",
+        "description": "Select a user to play the game with!",
+        "required": true
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Community/tic-tac-toe.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "trivia",
+    "name": "trivia",
+    "category": "Community",
+    "description": "Starts a trivia game!",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [
+      {
+        "name": "category",
+        "type": "string",
+        "description": "Choose a trivia category",
+        "required": true
+      },
+      {
+        "name": "language",
+        "type": "string",
+        "description": "Choose a language for the questions",
+        "required": true
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Community/trivia.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "userinfo",
+    "name": "userinfo",
+    "category": "Community",
+    "description": "Get information about a user",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [
+      {
+        "name": "target",
+        "type": "user",
+        "description": "Select a user",
+        "required": false
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Community/userinfo.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "vote",
+    "name": "vote",
+    "category": "Community",
+    "description": "Vote for our bot on Top.gg to support us! \u2764",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [],
+    "subcommands": [],
+    "source": "commands/Community/vote.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "vouch",
+    "name": "vouch",
+    "category": "Community",
+    "description": "Manage the server-specific vouch system",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [
+      {
+        "name": "user",
+        "type": "user",
+        "description": "The user to vouch for",
+        "required": true
+      },
+      {
+        "name": "note",
+        "type": "string",
+        "description": "The note for the vouch",
+        "required": true
+      },
+      {
+        "name": "user",
+        "type": "user",
+        "description": "The user to check (defaults to yourself)",
+        "required": false
+      },
+      {
+        "name": "channel",
+        "type": "channel",
+        "description": "The channel to post vouch notifications",
+        "required": true
+      }
+    ],
+    "subcommands": [
+      {
+        "name": "give",
+        "description": "Give a vouch to another user in this server"
+      },
+      {
+        "name": "check",
+        "description": "Check vouches for a user in this server"
+      },
+      {
+        "name": "leaderboard",
+        "description": "View the vouch leaderboard for this server"
+      },
+      {
+        "name": "setup",
+        "description": "Set up the vouch channel for this server (admin only)"
+      }
+    ],
+    "source": "commands/Community/vouch.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "wiki",
+    "name": "wiki",
+    "category": "Community",
+    "description": "Search Wikipedia for information",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [
+      {
+        "name": "query",
+        "type": "string",
+        "description": "What to search for on Wikipedia",
+        "required": true
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Community/wiki.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "24-7",
+    "name": "24-7",
+    "category": "Moderation",
+    "description": "Keep the bot in a voice channel 24/7",
+    "permission": "ManageGuild",
+    "options": [],
+    "subcommands": [
+      {
+        "name": "enable",
+        "description": "Make the bot join a voice channel and stay there 24/7"
+      },
+      {
+        "name": "disable",
+        "description": "Make the bot leave and stop staying in voice"
+      },
+      {
+        "name": "status",
+        "description": "Show the current 24/7 voice status"
+      }
+    ],
+    "source": "commands/Moderation/24-7.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "addrole",
+    "name": "addrole",
+    "category": "Moderation",
+    "description": "Add a role to a user",
+    "permission": "ModerateMembers",
+    "options": [
+      {
+        "name": "target",
+        "type": "user",
+        "description": "The user to add the role to",
+        "required": true
+      },
+      {
+        "name": "role",
+        "type": "role",
+        "description": "The role to add",
+        "required": true
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Moderation/addrole.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "automod",
+    "name": "automod",
+    "category": "Moderation",
+    "description": "\ud83d\udee1\ufe0f Configure auto-moderation",
+    "permission": "ManageGuild",
+    "options": [],
+    "subcommands": [
+      {
+        "name": "enable",
+        "description": "Enable AutoMod"
+      },
+      {
+        "name": "disable",
+        "description": "Disable AutoMod"
+      },
+      {
+        "name": "status",
+        "description": "View AutoMod status"
+      }
+    ],
+    "source": "commands/Moderation/automod.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "ban",
+    "name": "ban",
+    "category": "Moderation",
+    "description": "Ban a member from this guild",
+    "permission": "BanMembers",
+    "options": [
+      {
+        "name": "user",
+        "type": "user",
+        "description": "The user you want to ban from the guild",
+        "required": true
+      },
+      {
+        "name": "reason",
+        "type": "string",
+        "description": "Reason For Ban",
+        "required": true
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Moderation/ban.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "create-embed",
+    "name": "create-embed",
+    "category": "Moderation",
+    "description": "Build an embed with buttons and modals",
+    "permission": "ManageMessages",
+    "options": [],
+    "subcommands": [],
+    "source": "commands/Moderation/createembed.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "custom",
+    "name": "custom",
+    "category": "Moderation",
+    "description": "Manage and use custom commands",
+    "permission": "ManageChannels",
+    "options": [
+      {
+        "name": "name",
+        "type": "string",
+        "description": "The command name",
+        "required": true
+      },
+      {
+        "name": "response",
+        "type": "string",
+        "description": "The response for the command",
+        "required": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "description": "The command name to delete",
+        "required": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "description": "The command name to use",
+        "required": true
+      }
+    ],
+    "subcommands": [
+      {
+        "name": "add",
+        "description": "Add a new custom command"
+      },
+      {
+        "name": "delete",
+        "description": "Delete a custom command"
+      },
+      {
+        "name": "list",
+        "description": "List all custom commands"
+      },
+      {
+        "name": "use",
+        "description": "Use a custom command"
+      }
+    ],
+    "source": "commands/Moderation/custom.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "dm",
+    "name": "dm",
+    "category": "Moderation",
+    "description": "Send a server-related DM. Replies to the bot are not received.",
+    "permission": "ManageMessages",
+    "options": [
+      {
+        "name": "user",
+        "type": "user",
+        "description": "The server member to message",
+        "required": true
+      },
+      {
+        "name": "message",
+        "type": "string",
+        "description": "The server-related message to send",
+        "required": true
+      },
+      {
+        "name": "reason",
+        "type": "string",
+        "description": "Reason for sending this server-related message",
+        "required": false
+      },
+      {
+        "name": "anonymous",
+        "type": "boolean",
+        "description": "Hide your identity and show the message as Server Staff",
+        "required": false
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Moderation/dm.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "emoji-steal",
+    "name": "emoji-steal",
+    "category": "Moderation",
+    "description": "Add an emoji to this server",
+    "permission": "ManageEmojisAndStickers",
+    "options": [
+      {
+        "name": "emoji",
+        "type": "string",
+        "description": "The emoji to steal (e.g., :emoji:)",
+        "required": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "description": "Name for the new emoji",
+        "required": true
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Moderation/emoji-steal.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "kick",
+    "name": "kick",
+    "category": "Moderation",
+    "description": "Kick A Member",
+    "permission": "KickMembers",
+    "options": [
+      {
+        "name": "target",
+        "type": "user",
+        "description": "User You Want To Kick",
+        "required": true
+      },
+      {
+        "name": "reason",
+        "type": "string",
+        "description": "Reason For Kicking",
+        "required": false
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Moderation/kick.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "lock",
+    "name": "lock",
+    "category": "Moderation",
+    "description": "Lock a channel",
+    "permission": "ManageChannels",
+    "options": [
+      {
+        "name": "channel",
+        "type": "channel",
+        "description": "The channel you want to lock",
+        "required": true
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Moderation/lock.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "nick",
+    "name": "nick",
+    "category": "Moderation",
+    "description": "Change a user\u2019s nickname",
+    "permission": "ManageNicknames",
+    "options": [
+      {
+        "name": "user",
+        "type": "user",
+        "description": "The user to rename",
+        "required": true
+      },
+      {
+        "name": "nickname",
+        "type": "string",
+        "description": "The new nickname (or blank to reset)",
+        "required": false
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Moderation/nick.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "poll",
+    "name": "poll",
+    "category": "Moderation",
+    "description": "Create a poll with up to 5 options",
+    "permission": "ManageMessages",
+    "options": [
+      {
+        "name": "question",
+        "type": "string",
+        "description": "The poll question",
+        "required": true
+      },
+      {
+        "name": "option1",
+        "type": "string",
+        "description": "First option",
+        "required": true
+      },
+      {
+        "name": "option2",
+        "type": "string",
+        "description": "Second option",
+        "required": true
+      },
+      {
+        "name": "option3",
+        "type": "string",
+        "description": "Third option",
+        "required": false
+      },
+      {
+        "name": "option4",
+        "type": "string",
+        "description": "Fourth option",
+        "required": false
+      },
+      {
+        "name": "option5",
+        "type": "string",
+        "description": "Fifth option",
+        "required": false
+      },
+      {
+        "name": "anonymous",
+        "type": "boolean",
+        "description": "Hide poll creator? (Default: false)",
+        "required": false
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Moderation/poll.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "purge",
+    "name": "purge",
+    "category": "Moderation",
+    "description": "Purge messages in this channel with various options",
+    "permission": "ManageMessages",
+    "options": [
+      {
+        "name": "amount",
+        "type": "integer",
+        "description": "Number of messages to delete (1-100)",
+        "required": true
+      },
+      {
+        "name": "target",
+        "type": "user",
+        "description": "The user whose messages to delete",
+        "required": true
+      },
+      {
+        "name": "amount",
+        "type": "integer",
+        "description": "Number of messages to scan (1-100)",
+        "required": true
+      },
+      {
+        "name": "amount",
+        "type": "integer",
+        "description": "Number of messages to scan (1-100)",
+        "required": true
+      },
+      {
+        "name": "allbots",
+        "type": "boolean",
+        "description": "Delete messages from all bots (default: false)",
+        "required": false
+      },
+      {
+        "name": "amount",
+        "type": "integer",
+        "description": "Number of messages to scan (1-100)",
+        "required": true
+      },
+      {
+        "name": "text",
+        "type": "string",
+        "description": "Text to search for in messages",
+        "required": true
+      },
+      {
+        "name": "amount",
+        "type": "integer",
+        "description": "Number of messages to scan (1-100)",
+        "required": true
+      },
+      {
+        "name": "amount",
+        "type": "integer",
+        "description": "Number of messages to scan (1-100)",
+        "required": true
+      },
+      {
+        "name": "amount",
+        "type": "integer",
+        "description": "Number of messages to scan (1-100)",
+        "required": true
+      },
+      {
+        "name": "amount",
+        "type": "integer",
+        "description": "Number of messages to scan (1-100)",
+        "required": true
+      }
+    ],
+    "subcommands": [
+      {
+        "name": "all",
+        "description": "Purge a specific number of messages"
+      },
+      {
+        "name": "user",
+        "description": "Purge messages from a specific user"
+      },
+      {
+        "name": "bot",
+        "description": "Purge bot messages"
+      },
+      {
+        "name": "humans",
+        "description": "Purge messages from human users only"
+      },
+      {
+        "name": "contains",
+        "description": "Purge messages containing specific text"
+      },
+      {
+        "name": "links",
+        "description": "Purge messages containing links"
+      },
+      {
+        "name": "attachments",
+        "description": "Purge messages with attachments"
+      },
+      {
+        "name": "emojis",
+        "description": "Purge messages containing emojis"
+      }
+    ],
+    "source": "commands/Moderation/purge.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "removerole",
+    "name": "removerole",
+    "category": "Moderation",
+    "description": "Remove a role from a user",
+    "permission": "ManageRoles",
+    "options": [
+      {
+        "name": "target",
+        "type": "user",
+        "description": "The user to remove the role from",
+        "required": true
+      },
+      {
+        "name": "role",
+        "type": "role",
+        "description": "The role to remove",
+        "required": true
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Moderation/removerole.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "rolepanel",
+    "name": "rolepanel",
+    "category": "Moderation",
+    "description": "Create an advanced button-based role panel",
+    "permission": "ManageRoles",
+    "options": [],
+    "subcommands": [],
+    "source": "commands/Moderation/rolepanel.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "say",
+    "name": "say",
+    "category": "Moderation",
+    "description": "Send a message through the bot with advanced options",
+    "permission": "ManageMessages",
+    "options": [
+      {
+        "name": "channel",
+        "type": "channel",
+        "description": "Channel to send the message to",
+        "required": true
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Moderation/say.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "security",
+    "name": "security",
+    "category": "Moderation",
+    "description": "\ud83d\udea8 Configure automated account security",
+    "permission": "ManageGuild",
+    "options": [
+      {
+        "name": "channel",
+        "type": "channel",
+        "description": "Automated security channel",
+        "required": true
+      },
+      {
+        "name": "log_channel",
+        "type": "channel",
+        "description": "Moderation/security log channel",
+        "required": false
+      },
+      {
+        "name": "cleanup_hours",
+        "type": "integer",
+        "description": "Delete the users messages from the last X hours",
+        "required": false
+      },
+      {
+        "name": "dm_user",
+        "type": "boolean",
+        "description": "DM the user about the security action",
+        "required": false
+      },
+      {
+        "name": "ban_after",
+        "type": "integer",
+        "description": "Permanent ban after this many violations",
+        "required": false
+      },
+      {
+        "name": "first_timeout",
+        "type": "integer",
+        "description": "First violation timeout in minutes",
+        "required": false
+      },
+      {
+        "name": "second_timeout",
+        "type": "integer",
+        "description": "Second violation timeout in minutes",
+        "required": false
+      },
+      {
+        "name": "third_timeout",
+        "type": "integer",
+        "description": "Third violation timeout in minutes",
+        "required": false
+      },
+      {
+        "name": "user",
+        "type": "user",
+        "description": "User to whitelist",
+        "required": true
+      },
+      {
+        "name": "user",
+        "type": "user",
+        "description": "User to remove",
+        "required": true
+      },
+      {
+        "name": "role",
+        "type": "role",
+        "description": "Role to whitelist",
+        "required": true
+      },
+      {
+        "name": "role",
+        "type": "role",
+        "description": "Role to remove",
+        "required": true
+      }
+    ],
+    "subcommands": [
+      {
+        "name": "setup",
+        "description": "Configure the automated security system"
+      },
+      {
+        "name": "enable",
+        "description": "Enable automated security"
+      },
+      {
+        "name": "disable",
+        "description": "Disable automated security"
+      },
+      {
+        "name": "status",
+        "description": "View automated security settings"
+      },
+      {
+        "name": "add",
+        "description": "Whitelist a user"
+      },
+      {
+        "name": "remove",
+        "description": "Remove a user from the whitelist"
+      },
+      {
+        "name": "role-add",
+        "description": "Whitelist a role"
+      },
+      {
+        "name": "role-remove",
+        "description": "Remove a role from the whitelist"
+      }
+    ],
+    "source": "commands/Moderation/security.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "slowmode",
+    "name": "slowmode",
+    "category": "Moderation",
+    "description": "Sets slowmode for the current channel",
+    "permission": "ManageChannels",
+    "options": [
+      {
+        "name": "seconds",
+        "type": "integer",
+        "description": "Slowmode duration in seconds (0 to disable)",
+        "required": true
+      },
+      {
+        "name": "silent",
+        "type": "boolean",
+        "description": "Whether to show the response only to you (default: true)",
+        "required": false
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Moderation/slowmode.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "sticky",
+    "name": "sticky",
+    "category": "Moderation",
+    "description": "See the command implementation for its behavior.",
+    "permission": "Not restricted by a default command permission in the builder; check server configuration and command logic.",
+    "options": [],
+    "subcommands": [
+      {
+        "name": "create",
+        "description": "Subcommand details are defined in the source."
+      },
+      {
+        "name": "remove",
+        "description": "Subcommand details are defined in the source."
+      },
+      {
+        "name": "refresh",
+        "description": "Subcommand details are defined in the source."
+      },
+      {
+        "name": "info",
+        "description": "Subcommand details are defined in the source."
+      },
+      {
+        "name": "list",
+        "description": "Subcommand details are defined in the source."
+      }
+    ],
+    "source": "commands/Moderation/sticky.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "timeout",
+    "name": "timeout",
+    "category": "Moderation",
+    "description": "Timeout a user",
+    "permission": "ModerateMembers",
+    "options": [
+      {
+        "name": "user",
+        "type": "user",
+        "description": "The user to timeout",
+        "required": true
+      },
+      {
+        "name": "duration",
+        "type": "string",
+        "description": "Duration (e.g., 10m, 1h, 1d)",
+        "required": true
+      },
+      {
+        "name": "reason",
+        "type": "string",
+        "description": "Reason for timeout",
+        "required": false
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Moderation/timeout.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "unban",
+    "name": "unban",
+    "category": "Moderation",
+    "description": "Unban a user from this guild",
+    "permission": "BanMembers",
+    "options": [
+      {
+        "name": "userid",
+        "type": "string",
+        "description": "The ID of the user you want to unban",
+        "required": true
+      },
+      {
+        "name": "reason",
+        "type": "string",
+        "description": "Reason for the unban",
+        "required": false
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Moderation/unban.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "unlock",
+    "name": "unlock",
+    "category": "Moderation",
+    "description": "Unlock a channel",
+    "permission": "ManageChannels",
+    "options": [
+      {
+        "name": "channel",
+        "type": "channel",
+        "description": "The channel you want to unlock",
+        "required": true
+      }
+    ],
+    "subcommands": [],
+    "source": "commands/Moderation/unlock.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "welcome",
+    "name": "welcome",
+    "category": "Moderation",
+    "description": "Manage welcome messages for this server",
+    "permission": "ManageGuild",
+    "options": [
+      {
+        "name": "channel",
+        "type": "channel",
+        "description": "Channel to send welcome messages",
+        "required": true
+      }
+    ],
+    "subcommands": [
+      {
+        "name": "enable",
+        "description": "Enable welcome messages"
+      },
+      {
+        "name": "disable",
+        "description": "Disable welcome messages"
+      }
+    ],
+    "source": "commands/Moderation/welcome.js",
+    "ownerOnly": false
+  },
+  {
+    "slug": "redeploy",
+    "name": "redeploy",
+    "category": "Owner",
+    "description": "See the command implementation for its behavior.",
+    "permission": "Owner only",
+    "options": [],
+    "subcommands": [],
+    "source": "commands/Owner/redeploy.js",
+    "ownerOnly": true
+  }
+]

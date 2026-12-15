@@ -1,0 +1,3 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "Terms of Service", description: "Terms of service information for MultiZeno. This draft requires review before publication.", robots: { index: false, follow: true } };
+export default function Page() { return <div className="mx-auto max-w-3xl px-5 py-16"><p className="text-xs font-bold tracking-widest text-amber-300">DRAFT - REVIEW REQUIRED</p><h1 className="mt-4 text-4xl font-bold">Terms of Service</h1><p className="mt-5 text-slate-400">This page is a placeholder and must not be published as a final legal document. Add the approved terms governing use of MultiZeno, availability, acceptable use, disclaimers, liability and contact information before publication.</p></div>; }
